@@ -3,11 +3,10 @@
 # Project Overview
 This project focuses on analyzing coffee sales data using Microsoft Excel. The objective was to transform raw datasets into a structured, analysis-ready dataset and develop an interactive dashboard to visualize sales performance, customer purchasing behavior, and regional sales trends.
 
+
+# Dashboard Preview
 <img width="1188" height="527" alt="coffeedatasetprojectjpg" src="https://github.com/user-attachments/assets/9bf8ae58-8d60-4039-94ee-e072a3b84235" />
 
-## 📸 Dashboard Preview
-
-![Coffee Sales Dashboard](./coffee_sales_dashboard.png)
 
 # Data Cleaning and Preparation
 The project involved the following steps:
